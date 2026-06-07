@@ -1,0 +1,6 @@
+{
+  "name": "Avito Resale Calculator",
+  "description": "An interactive bookkeeping journal and profit calculator for Avito resale. Track costs, revenue, commissions, taxes, net profit, and ROI with dynamic charts and Excel import/export capability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
